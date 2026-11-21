@@ -12,10 +12,9 @@ title: "About Me"
 :::
 
 ::: {.about-text}
-I'm an M.Sc. student in Applied Psychology at the
-University of Trieste, working at the intersection of [statistical
-genomics]{.highlight}, machine learning, and psychology to
-understand the biological mechanisms underlying complex traits.
+I am a visiting scholar at Washington University in St. Louis where I am working 
+at the intersection of [statistical genomics]{.highlight}, machine learning, 
+and psychology to understand the biological mechanisms underlying complex traits.
 
 My long-term goal is to bridge clinical and psychological knowledge
 with quantitative genomic models - using [polygenic models]{.highlight}, omics data
