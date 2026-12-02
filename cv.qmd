@@ -2,8 +2,8 @@
 title: "CV"
 ---
 
-M.Sc. student in Applied Psychology at the University of Trieste, interested
-in the biological mechanisms underlying human behavior and psychiatric
+Currently a visiting scholar at Washington University in St. Louis at School of Medicine.
+I am interested in the biological mechanisms underlying human behavior and psychiatric
 traits, studied through computational approaches at the intersection of
 statistical genetics and biological psychiatry.
 
