@@ -1,6 +1,8 @@
 ---
 title: "Luca Sclisizzo"
-subtitle: "MSc Student in Applied Psychology · University of Trieste"
+subtitle: "Visiting Scholar at WashU
+  <br>
+  MSc in Applied Psychology"
 about:
   template: trestles
   image: ../files/profile.jpg
