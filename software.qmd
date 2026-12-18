@@ -27,6 +27,19 @@ npm install
 [Changelog](https://github.com/Luca-Sclisizzo/AcademiCV/releases/){.pub-badge target="_blank" rel="noopener"}
 :::
 
+::: {.pub-list}
+[LitBridge]{.pub-title}\
+A personal workflow for collecting, organizing, syncing, and annotating scientific papers with Zotero, Obsidian, ZotLit, and Nutstore.
+
+**Current version:** [`0.1.0`]{.pub-version} - Initial release.
+```bash
+git clone https://github.com/Luca-Sclisizzo/LitBridge.git
+cd LitBridge
+```
+[GitHub Repo](https://github.com/Luca-Sclisizzo/LitBridge.git){.pub-badge target="_blank" rel="noopener"}
+[Changelog](https://github.com/Luca-Sclisizzo/LitBridge/releases/){.pub-badge target="_blank" rel="noopener"}
+:::
+
 ## Data & Code
 
 Data, analysis scripts, and preregistrations for individual papers are linked

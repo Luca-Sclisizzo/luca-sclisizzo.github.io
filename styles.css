@@ -33,6 +33,9 @@ main h2 {
   list-style: none;
   padding-left: 0;
 }
+.pub-list + .pub-list {
+  margin-top: 2rem;
+}
 
 .pub-title {
   font-weight: 600;
